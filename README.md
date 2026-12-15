@@ -1,34 +1,46 @@
-<div align="center">
-  <img src="./roshan-portrait.webp" width="180" alt="Roshan Sharma professional portrait" />
-  <h1>Hi, I’m Roshan Sharma 👋</h1>
-  <p><strong>B.Sc. CSIT student · AI & software development · Raspberry Pi & IoT</strong></p>
-  <p>Based in Nepal · Open to paid technology internships and remote opportunities</p>
-  <p><a href="https://www.roshansharma.dev/">Portfolio</a> · <a href="https://www.linkedin.com/in/hacker-roshan-sharma">LinkedIn</a> · <a href="https://www.facebook.com/share/1NVQDoWD2z/">Facebook</a> · <a href="mailto:hackerroshan58@gmail.com">Email</a></p>
-</div>
+<p align="center">
+  <img src="./roshan-portrait.webp" width="148" alt="Portrait of Roshan Sharma" />
+</p>
+
+<h1 align="center">Roshan Sharma</h1>
+
+<p align="center">
+  <strong>AI &amp; Software Development · Android · Raspberry Pi</strong><br />
+  Third-year B.Sc. CSIT student · Sixth semester · Nepal
+</p>
+
+<p align="center">
+  <a href="https://www.roshansharma.dev/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hacker-roshan-sharma"><strong>LinkedIn</strong></a>
+</p>
+
+---
 
 ## About me
 
-I am studying Computer Science and Information Technology at [National Infotech College](https://nationalinfotechcollege.edu.np/). I enjoy building projects that connect software, AI and hardware, and I am looking for opportunities to learn and contribute with an engineering team.
+I study Computer Science and Information Technology at National Infotech College, affiliated with Tribhuvan University. My projects span Python-based automation, Android voice interfaces, and Raspberry Pi. I like testing on real devices, especially when permissions, audio, or performance make a feature behave differently from a demo.
 
-## Selected projects
+I’m open to **paid internships** in software engineering, applied AI, and cybersecurity.
 
-| Project | Focus |
-| --- | --- |
-| [JARVIS OS](https://github.com/Roshanabcd/jarvis4raspberry) | AI assistant, voice interaction and Raspberry Pi integration |
-| [Real-time Chat](https://github.com/Roshanabcd/Realtimechat) | Next.js, React and Socket.io |
-| [EduForAll](https://github.com/Roshanabcd/educationforall) | Learning interfaces and student tools |
-| ORION AI | Android assistant prototype in development |
-| Project Infinity | Game development and performance exploration |
+## Selected work
 
-## Technologies I use and explore
+| Project | What I’ve worked on |
+| :--- | :--- |
+| **JARVIS OS** | Tested voice interaction, permission-aware tool use, and service recovery for a Raspberry Pi assistant. |
+| **ORION AI** | Tested speech capture, spoken replies, and interruption on a physical Android phone. |
+| **Project Infinity** | Checked movement, collisions, and frame pacing for an open-world game, with device testing on Android and Raspberry Pi. |
+| **Real-time Chat** | Explored live messaging with Next.js, React, and Socket.IO. |
+| **EduForAll** | Built learning interfaces and tools for students. |
 
-Python · JavaScript · TypeScript · React · Next.js · Kotlin · Linux · Git · Raspberry Pi · ESP32 · SQL
+JARVIS OS, ORION AI, and Project Infinity are works in progress. Find more about my work on my [portfolio](https://www.roshansharma.dev/).
 
-## Get in touch
+## Tools I use
 
-- Portfolio: [roshansharma.dev](https://www.roshansharma.dev/)
-- Email: [hackerroshan58@gmail.com](mailto:hackerroshan58@gmail.com)
-- LinkedIn: [Roshan Sharma](https://www.linkedin.com/in/hacker-roshan-sharma)
-- Instagram: [@hackerroshan0](https://www.instagram.com/hackerroshan0/)
+- **Programming:** Python, Kotlin, JavaScript, TypeScript, SQL
+- **Platforms:** Android, Linux, Raspberry Pi, ESP32
+- **Web and development:** React, Next.js, Git, REST APIs
 
-I welcome paid internship opportunities, open-source collaboration and practical engineering challenges.
+## Let’s connect
+
+If you’re hiring an intern or working on a project in these areas, reach me on [LinkedIn](https://www.linkedin.com/in/hacker-roshan-sharma).
