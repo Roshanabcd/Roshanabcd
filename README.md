@@ -1,8 +1,4 @@
-<img src="./profile-banner.svg" width="100%" alt="Roshan Sharma — AI, Android, and Raspberry Pi" />
-
-<p align="center">
-  <img src="./roshan-portrait.webp" width="148" alt="Portrait of Roshan Sharma" />
-</p>
+<img src="./profile-banner.svg" width="100%" alt="Roshan Sharma, pictured — AI, Android, and Raspberry Pi" />
 
 <p align="center">
   <strong>Third-year B.Sc. CSIT student · Sixth semester · Nepal</strong><br />
