@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" role="img" aria-labelledby="t d">
+<title id="t">Roshan Sharma</title><desc id="d">AI, Android and Raspberry Pi. A navy and lavender technology banner with circuit traces.</desc>
+<defs><linearGradient id="b"><stop stop-color="#101628"/><stop offset=".64" stop-color="#191C37"/><stop offset="1" stop-color="#24204A"/></linearGradient><linearGradient id="c"><stop stop-color="#BEAAFF"/><stop offset="1" stop-color="#6EDED3"/></linearGradient><radialGradient id="g"><stop stop-color="#7C67E8" stop-opacity=".38"/><stop offset="1" stop-color="#7C67E8" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="1078" height="286" rx="25" fill="url(#b)" stroke="#3C3E63" stroke-width="2"/>
+<ellipse cx="900" cy="143" rx="180" ry="130" fill="url(#g)"/>
+<g opacity=".12" stroke="#A29CD7" fill="none"><path d="M650 40H1080"/><path d="M650 80H1080"/><path d="M650 120H1080"/><path d="M650 160H1080"/><path d="M650 200H1080"/><path d="M650 240H1080"/><path d="M660 0V288"/><path d="M700 0V288"/><path d="M740 0V288"/><path d="M780 0V288"/><path d="M820 0V288"/><path d="M860 0V288"/><path d="M900 0V288"/><path d="M940 0V288"/><path d="M980 0V288"/><path d="M1020 0V288"/><path d="M1060 0V288"/></g>
+<g fill="none" stroke="url(#c)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path opacity=".65" d="M662 54h88l33 33h40m-126 45h86l40 40m0 37h-54l-38 38h-50m250-153h39l35-35h42m-116 88h74l35-32h26m-135 55h27l42 43h47"/>
+<rect x="823" y="79" width="108" height="130" rx="19" fill="#20213E"/><rect x="832" y="88" width="90" height="112" rx="13" opacity=".25"/>
+<path d="M859 130l-16 15 16 15m36-30 16 15-16 15m-11-36-13 42" stroke-width="3.2"/>
+</g><g fill="#BAA7FF"><circle cx="662" cy="54" r="4"/><circle cx="697" cy="132" r="4"/><circle cx="681" cy="247" r="4"/><circle cx="1047" cy="59" r="4" fill="#80E1D9"/><circle cx="1047" cy="213" r="4" fill="#80E1D9"/></g>
+<path d="M63 70h27" stroke="#BBA7FF" stroke-width="3" stroke-linecap="round"/>
+<text x="106" y="77" fill="#D9CFFF" font-size="18" letter-spacing="3.2" font-family="monospace">B.SC. CSIT  /  NEPAL</text>
+<text x="59" y="155" fill="#FCFBFF" font-size="72" font-weight="700" letter-spacing="-2.6" font-family="sans-serif">Roshan Sharma</text>
+<text x="64" y="204" fill="#D9E0F4" font-size="29" font-family="sans-serif">AI · Android · Raspberry Pi</text>
+<text x="65" y="249" fill="#87E5DB" font-size="20" font-family="monospace">roshansharma.dev</text>
+</svg>
