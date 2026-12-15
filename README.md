@@ -1,9 +1,7 @@
-<p align="center">
-  <img src="./profile-banner.svg" width="1080" alt="Roshan Sharma | AI, Android, and Raspberry Pi" />
-</p>
+<img src="./profile-banner.svg" width="100%" alt="Roshan Sharma — AI, Android, and Raspberry Pi" />
 
 <p align="center">
-  <img src="./roshan-portrait.webp" width="112" alt="Portrait of Roshan Sharma" />
+  <img src="./roshan-portrait.webp" width="148" alt="Portrait of Roshan Sharma" />
 </p>
 
 <p align="center">
@@ -12,11 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.roshansharma.dev/"><strong>Portfolio ↗</strong></a>
+  <a href="https://www.roshansharma.dev/"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/hacker-roshan-sharma"><strong>LinkedIn ↗</strong></a>
+  <a href="https://www.linkedin.com/in/hacker-roshan-sharma"><strong>LinkedIn</strong></a>
   &nbsp;·&nbsp;
-  <a href="#selected-projects"><strong>Explore my projects ↓</strong></a>
+  <a href="mailto:hackerroshan58@gmail.com"><strong>Email</strong></a>
+  <br />
+  <a href="https://www.facebook.com/share/1NVQDoWD2z/">Facebook</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/hackerroshan0/">Instagram</a>
 </p>
 
 ---
